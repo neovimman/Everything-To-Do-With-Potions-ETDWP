@@ -1,20 +1,9 @@
-# Build output
 target/
-
-# IDE
 .idea/
 *.iml
 .vscode/
 *.swp
-
-# Docs and prompts
 docs/
-
-# Test Suite
 src/test
-
-# OS
 .DS_Store
-
-# Logs
 *.log
