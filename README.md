@@ -3,7 +3,7 @@ _Creator: `neovimMan`_
 
 _Platform: `Minecraft Java Edition 26.x & 1.21.x (Paper only)`_
 
-_Latest Version: `1.1.0`_
+_Latest Version: `1.2.0`_
 
 _This is a plugin that modifies certain vanilla potion / brewing behaviors to fit your server's needs._
 

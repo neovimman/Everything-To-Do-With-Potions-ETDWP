@@ -7,3 +7,4 @@ docs/
 src/test
 .DS_Store
 *.log
+.mise.toml
