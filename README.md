@@ -7,6 +7,8 @@ _Latest Version: `1.1.0`_
 
 _This is a plugin that modifies certain vanilla potion / brewing behaviors to fit your server's needs._
 
+## Report any and all bugs/issues to: https://github.com/neovimman/Everything-To-Do-With-Potions-ETDWP/issues
+
 ## Behavior 1: Extend Potent Durations
 
 **What it does:** `Extends potent / upgraded potion durations`
@@ -46,12 +48,6 @@ _This is a plugin that modifies certain vanilla potion / brewing behaviors to fi
 - This is 20s by default, and you can increase it or decrease it.
 - The multiplier is applied every time a brewing stand starts a brew, so continuously fed stands (hopper/dropper farms) stay fast on every cycle.
 - Lingering potions: the area effect cloud vanilla creates uses only 25% of the potion's duration. A configured `8:00` duration becomes about `2:00` in the cloud; this is vanilla behavior, not a plugin bug.
-
-## Notes and limitations
-
-- **Paper only.** The plugin uses Paper's data-component API and will not load on Spigot.
-- Potions with no base type (uncraftable / custom-only potions created by commands or other plugins) cannot be matched by any behavior.
-- This plugin manages the `minecraft:potion_duration_scale` and `minecraft:max_stack_size` components on potion items that match the configured keys. Removing a key, or disabling the behavior, strips those components again on the next sweep.
 
 ## config.yml
 
